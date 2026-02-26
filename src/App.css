@@ -27,3 +27,113 @@ button {
   border-radius: 4px;
   background-color: rgb(248 185 42);
 }
+
+/* ── Item rows ── */
+.item-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  margin-bottom: 12px;
+}
+
+.item-body p {
+  margin: 2px 0 0;
+  font-size: 0.9rem;
+}
+
+.item-form {
+  text-align: left;
+  margin-top: 10px;
+}
+
+.item-form > div {
+  margin-bottom: 8px;
+}
+
+.item-form textarea {
+  width: 100%;
+  min-height: 60px;
+}
+
+/* ── Logo image ── */
+.logo-img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.skill-logo {
+  width: 24px;
+  height: 24px;
+}
+
+/* ── Empty logo badge ── */
+.logo-empty-badge {
+  display: inline-block;
+  padding: 2px 6px;
+  font-size: 0.7rem;
+  border: 1px dashed #aaa;
+  border-radius: 4px;
+  color: #888;
+  background: #f5f5f5;
+}
+
+/* ── Dropzone ── */
+.dropzone {
+  border: 2px dashed #aaa;
+  border-radius: 8px;
+  padding: 16px;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.2s;
+  margin-top: 4px;
+}
+
+.dropzone:hover,
+.dropzone-active {
+  border-color: rgb(29, 83, 159);
+  background: #f0f4ff;
+}
+
+.dropzone-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.dropzone-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.dropzone-hint {
+  font-size: 0.8rem;
+  color: #888;
+  margin: 0;
+}
+
+/* ── Skills grid ── */
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.skill-chip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  background: #f0f4ff;
+  border: 1px solid #c0cfe8;
+  font-size: 0.9rem;
+}
