@@ -24,7 +24,9 @@ test("submits education form to the server", async () => {
   await userEvent.type(screen.getByLabelText(/grade/i), "86%");
   await userEvent.type(screen.getByLabelText(/logo url/i), "example-logo.png");
 
-  await userEvent.click(screen.getByRole("button", { name: /save education/i }));
+  await userEvent.click(
+    screen.getByRole("button", { name: /save education/i })
+  );
 
   expect(global.fetch).toHaveBeenCalledWith("/resume/education", {
     method: "POST",
@@ -41,6 +43,8 @@ test("submits education form to the server", async () => {
     }),
   });
 
-  expect(await screen.findByText(/education saved with id: 1/i)).toBeInTheDocument();
+  expect(
+    await screen.findByText(/education saved with id: 1/i)
+  ).toBeInTheDocument();
   global.fetch.mockRestore();
 });

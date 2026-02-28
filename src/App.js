@@ -121,12 +121,17 @@ function App() {
           </form>
 
           {createdEducationId !== null && (
-            <p className="successMessage">Education saved with id: {createdEducationId}</p>
+            <p className="successMessage">
+              Education saved with id: {createdEducationId}
+            </p>
           )}
 
           {submitError && <p className="errorMessage">{submitError}</p>}
 
-          <button type="button" onClick={() => setIsEducationPageVisible(false)}>
+          <button
+            type="button"
+            onClick={() => setIsEducationPageVisible(false)}
+          >
             Back
           </button>
         </div>
@@ -146,7 +151,9 @@ function App() {
       <div className="resumeSection">
         <h2>Education</h2>
         <p>Education Placeholder</p>
-        <button onClick={() => setIsEducationPageVisible(true)}>Add Education</button>
+        <button onClick={() => setIsEducationPageVisible(true)}>
+          Add Education
+        </button>
         <br></br>
       </div>
       <div className="resumeSection">
