@@ -27,3 +27,31 @@ button {
   border-radius: 4px;
   background-color: rgb(248 185 42);
 }
+
+.skillPage {
+  padding-bottom: 20px;
+}
+
+.skillForm {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: left;
+  padding: 0 20px;
+}
+
+.skillForm input {
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid rgb(29, 83, 159);
+}
+
+.successMessage {
+  font-style: normal;
+  margin-top: 14px;
+}
+
+.errorMessage {
+  font-style: normal;
+  margin-top: 14px;
+}
