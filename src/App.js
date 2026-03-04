@@ -23,7 +23,9 @@ function App() {
         <br></br>
       </div>
       <br></br>
-      <button>Export</button>
+      <div className="exportButton">
+        <button onClick={() => window.print()}>Export</button>
+      </div>
     </div>
   );
 }
