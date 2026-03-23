@@ -27,3 +27,24 @@ button {
   border-radius: 4px;
   background-color: rgb(248 185 42);
 }
+
+.resumeContent {
+  padding: 10px;
+}
+
+.exporting .no-print {
+  display: none !important;
+}
+
+.exporting {
+  background-color: white;
+  color: black;
+  padding: 20px;
+}
+
+.exporting .resumeSection {
+  box-shadow: none;
+  margin-left: 5%;
+  margin-right: 5%;
+  text-align: left;
+}
