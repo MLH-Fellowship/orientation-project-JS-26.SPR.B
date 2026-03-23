@@ -1,0 +1,60 @@
+.userInfoSection {
+  background-color: white;
+  padding: 10px;
+  margin-left: 30%;
+  margin-right: 30%;
+  border-radius: 15px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23);
+  margin-bottom: 20px;
+  color: black;
+}
+
+.userInfoSection p {
+  font-style: italic;
+}
+
+.userName {
+  font-size: 1.2em;
+  font-weight: bold;
+  font-style: normal !important;
+}
+
+.formGroup {
+  margin-bottom: 12px;
+  text-align: left;
+  margin-left: 10%;
+  margin-right: 10%;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: bold;
+}
+
+.formGroup input {
+  width: 95%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1em;
+}
+
+.error {
+  color: red;
+  font-size: 0.85em;
+  margin-top: 2px;
+  display: block;
+}
+
+.formActions {
+  margin-top: 10px;
+}
+
+.formActions button {
+  margin: 0 5px;
+}
+
+.userInfoDisplay p {
+  margin: 4px 0;
+}
